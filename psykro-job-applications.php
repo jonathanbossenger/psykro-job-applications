@@ -13,7 +13,7 @@
  */
 
 // Exit if accessed directly.
-if (! defined('ABSPATH') ) {
+if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
@@ -180,9 +180,9 @@ function psykro_job_apps_handle_submission()
     // Get current user
     $current_user = wp_get_current_user();
 
-    // Validate user has applicant role
-    if (! in_array('applicant', $current_user->roles, true) && ! in_array('administrator', $current_user->roles, true) ) {
-        wp_send_json_error(array( 'message' => __('You must be an applicant to submit an application', 'psykro-job-applications') ));
+    // Validate user has applicant role or is an administrator
+    if ( ! current_user_can( 'upload_files' ) && ! current_user_can( 'manage_options' ) ) {
+        wp_send_json_error( array( 'message' => __( 'You must be an applicant to submit an application', 'psykro-job-applications' ) ) );
     }
 
     // Sanitize input
