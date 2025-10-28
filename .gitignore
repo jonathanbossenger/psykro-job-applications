@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Build
+build/
+
+# Composer
+vendor/
+
+# WordPress
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
