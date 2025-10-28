@@ -1,0 +1,21 @@
+{
+	"name": "psykro-job-applications",
+	"version": "1.0.0",
+	"description": "WordPress plugin for managing job applications",
+	"author": "Psykro",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip"
+	},
+	"devDependencies": {
+		"@babel/runtime": "^7.28.4",
+		"@wordpress/scripts": "^28.0.0"
+	}
+}
